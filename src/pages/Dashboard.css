@@ -1,0 +1,195 @@
+body{
+  margin:0;
+  background:#050816;
+  color:white;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+#root{
+    width: 100%;
+}
+
+/* NAVBAR */
+
+.navbar-box {
+  background: #1f1f1f;
+  border-radius: 8px;
+  margin: 0 auto;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+  max-width: 1100px;
+  padding: 0 20px;
+}
+
+.nav-right{
+  display:flex;
+  align-items:center;
+  gap:20px;
+}
+
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;   
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #9b87f5;
+  margin-left: 20px;
+}
+
+.logo span {
+  color: #ffffff;
+}
+
+.nav-links{
+  display:flex;
+  list-style:none;
+  gap:40px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color:    #aaa;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #6ea8ff;
+}
+
+.logout-btn {
+  background: transparent;
+  border: 1px solid #333;
+  padding: 8px 18px;
+  border-radius: 8px;
+  color: #ddd;
+  cursor: pointer;
+  margin-top: -3px;
+}
+
+.logout-btn:hover {
+  background: #1f1f1f;
+}
+
+/* CONTENT */
+
+.container{
+  padding:0px 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.label{
+  color:#7c8cff;
+  font-size:12px;
+  letter-spacing:2px;
+}
+
+.title{
+  font-size:42px;
+  margin-top:10px;
+}
+
+.title span{
+  color:#7c8cff;
+}
+
+.email{
+  color:#9ca3af;
+  margin-bottom:30px;
+}
+
+/* CARDS */
+
+.stats{
+  display:flex;
+  gap:25px;
+}
+
+.card{
+  background:#0f1324;
+  padding:30px;
+  border-radius:15px;
+  width:230px;
+}
+
+.card h2{
+  font-size:38px;
+  margin-bottom:10px;
+}
+
+.purple{
+  color:#8b7cff;
+}
+
+.green{
+  color:#37f1b0;
+}
+
+.red{
+  color:#ff5c5c;
+}
+
+/* PROGRESS */
+
+.progress-card{
+  background:#0f1324;
+  padding:25px;
+  border-radius:15px;
+  margin-top:30px;
+}
+
+.progress-header{
+  display:flex;
+  justify-content:space-between;
+  margin-bottom:10px;
+}
+
+.percent{
+  color:#37f1b0;
+}
+
+.progress-bar{
+  width:100%;
+  height:8px;
+  background:#2a2a2a;
+  border-radius:10px;
+}
+
+.progress{
+  width:33%;
+  height:8px;
+  border-radius:10px;
+  background:linear-gradient(90deg,#8b7cff,#37f1b0);
+}
+
+.content{
+    padding: 40px 0;
+}
+
+.wrapper{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.tasks-section {
+  margin-top: 30px;
+  background: #1f1f1f;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.dashboard{
+  min-height:100vh;
+  padding-bottom:40px;
+}
+
+html, body{
+  height:auto;
+  overflow-y:auto;
+}
